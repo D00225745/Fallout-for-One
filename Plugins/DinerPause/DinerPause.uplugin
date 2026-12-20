@@ -1,0 +1,12 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "1.0",
+    "FriendlyName": "Sophie's Diner Pause Menu",
+    "Description": "In-game pause, resume, return to menu and quit controls.",
+    "EnabledByDefault": true,
+    "CanContainContent": false,
+    "Modules": [
+        { "Name": "DinerPause", "Type": "RuntimeNoCommandlet", "LoadingPhase": "PostEngineInit" }
+    ]
+}
