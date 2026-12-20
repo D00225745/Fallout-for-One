@@ -1,8 +1,8 @@
-# Sophie's Diner
+# Fallout for One
 
-**[Download the game for Windows (64-bit, 2.12 GB)](https://github.com/D00225745/Sophies-Diner/releases/latest/download/SophiesDiner-Windows.zip)**
+**[Download the game for Windows (64-bit, 2.12 GB)](https://github.com/D00225745/Fallout-for-One/releases/latest/download/FalloutForOne-Windows.zip)**
 
-Right-click the ZIP, choose **Extract All**, then open the `SophiesDiner` folder and run **`Fallout_for_One.exe`**. That's the original project name. You can play without installing Unreal Engine.
+Right-click the ZIP, choose **Extract All**, then open the `FalloutForOne` folder and run **`Fallout_for_One.exe`**. You can play without installing Unreal Engine.
 
 It's Sophie's birthday. James is trying to get dinner on the table and you've got a choice between a banana peel and a bear trap. You can also let the poor man get on with his job.
 
@@ -14,7 +14,7 @@ Click **Skip** to go straight to the menu, then **Play**. When the traps pop up,
 
 I made this with Matthias Meyer and Aysu Ismail in Unreal Engine 5. I worked on the animations and helped with the level design.
 
-The camera stays wide during play, so [this 20-second clip](https://raw.githubusercontent.com/D00225745/Sophies-Diner/main/docs/preview.mp4) gives you a closer look at James pouring a drink and raising his glass.
+The camera stays wide during play, so [this 20-second clip](https://raw.githubusercontent.com/D00225745/Fallout-for-One/main/docs/preview.mp4) gives you a closer look at James pouring a drink and raising his glass.
 
 **Team** · Matthias Meyer, Aysu Ismail and Berk Tatar
 
