@@ -12,8 +12,6 @@ Click **Skip** to go straight to the menu, then **Play**. When the traps pop up,
 
 ## Animation
 
-I made this with Matthias Meyer and Aysu Ismail in Unreal Engine 5. I worked on the animations and helped with the level design.
-
 The camera stays wide during play, so [this 20-second clip](https://raw.githubusercontent.com/D00225745/Fallout-for-One/main/docs/preview.mp4) gives you a closer look at James pouring a drink and raising his glass.
 
 **Team** · Matthias Meyer, Aysu Ismail and Berk Tatar
