@@ -14,8 +14,6 @@ Click **Skip** to go straight to the menu, then **Play**. When the traps pop up,
 
 The camera stays wide during play, so [this 20-second clip](https://raw.githubusercontent.com/D00225745/Fallout-for-One/main/docs/preview.mp4) gives you a closer look at James pouring a drink and raising his glass.
 
-**Team** · Matthias Meyer, Aysu Ismail and Berk Tatar
-
 ## Code
 
 The [DinerPause plugin](Plugins/DinerPause) handles the pause menu, timing between choices and some of the animation work. [DinerMotion.cpp](Plugins/DinerPause/Source/DinerPause/Private/DinerMotion.cpp) shows how the props follow James's hands. The full Unreal project and its third-party assets are outside this repo. The Windows download includes the complete game.
